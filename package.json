@@ -1,0 +1,20 @@
+{
+  "name": "karakuri-memo-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@karakuri/plugin-sdk": "file:../karakuri/packages/plugin-sdk",
+    "@types/node": "^22.0.0",
+    "hono": "^4.13.27",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "memo",
+  "name": "メモ",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "description": "メモを書いて一覧・検索できます。Bot も道具でメモを読み書きできます",
+  "entry": "./src/index.ts",
+  "capabilities": ["tools", "storage", "http", "ui"],
+  "ui": {
+    "pages": [
+      { "id": "notes", "label": "メモ", "icon": "notebook", "entry": "./ui/page.html", "placement": "sidebar" }
+    ]
+  }
+}
